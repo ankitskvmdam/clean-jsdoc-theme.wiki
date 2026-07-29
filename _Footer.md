@@ -1,0 +1,1 @@
+_This wiki is auto-generated from [docs-site/docs](https://github.com/ankitskvmdam/clean-jsdoc-theme/tree/master/docs-site/docs). Edit there — changes sync automatically. Full docs: https://ankdev.me/clean-jsdoc-theme/_
